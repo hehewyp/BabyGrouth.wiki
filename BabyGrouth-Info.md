@@ -1,2 +1,3 @@
 BabyGrouth is an application for parents to record their children´s growth footprint. You can use it to record your babies´ height, weight, and head circuference. Also you can take photoes for your children in their birthday,and take notes on this application. After your children grow up, these photoes, diaries and growth records will be very important for them. 
+
 if you have any question please contact hehewyp@163.com
